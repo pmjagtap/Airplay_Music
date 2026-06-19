@@ -13,7 +13,7 @@
 
 This is working example of java based 'Airplay music streaming client app' complied after tracing network packets of Itune/Other_Working_Apps and assimilating various online un-official airplay documentation to play music on old airplay speaker.
 
-It uses [ALAC codec](https://github.com/macosforge/alac) with JNI interface for java app that emulates airplay audio protocol.
+It uses [ALAC codec](https://github.com/macosforge/alac) with JNI interface for java app that emulates airplay audio protocol. lib/ALACEncoder.dll is compiled using this source.
 
 **Installation/Run**
 
